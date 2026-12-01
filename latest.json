@@ -1,11 +1,11 @@
 {
-  "versao": "1.9.1",
+  "versao": "1.9.2",
   "data": "2026-12-01",
-  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.1/OktuCode-Automacoes-Cliente-Setup-1.9.1.exe",
-  "sha256": "29009BB10F5563EA62F812553E07A80964D8AFCBBB5F840ADD7E736C9F31E13A",
-  "tamanho": 63061341,
+  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.2/OktuCode-Automacoes-Cliente-Setup-1.9.2.exe",
+  "sha256": "41FDE29813AD81BE676720B57F820813662D15A57C57CDF88B4275238E238EF5",
+  "tamanho": 65127696,
   "changelog": [
-    "Demonstrativo: corrigido o clique de download do relatório.",
-    "Boleto e Demonstrativo: se o acesso LJ falhar, o CO é executado mesmo assim e a execução é marcada com erro."
+    "Corrigido o erro de certificado ao baixar atualizações e ao conectar na internet: o app agora usa os certificados do Windows.",
+    "Inclui as correções da 1.9.1: download do Demonstrativo e execução do CO quando o acesso LJ falha."
   ]
 }
