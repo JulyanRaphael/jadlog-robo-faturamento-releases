@@ -1,13 +1,11 @@
 {
-  "versao": "1.9.0",
-  "data": "2026-11-26",
-  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.0/OktuCode-Automacoes-Cliente-Setup-1.9.0.exe",
-  "sha256": "4911C1E8C6E58B3F00B6FAB2410F374164920EBAD099E78DDC4C3955F7D98AEC",
-  "tamanho": 63060935,
+  "versao": "1.9.1",
+  "data": "2026-12-01",
+  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.1/OktuCode-Automacoes-Cliente-Setup-1.9.1.exe",
+  "sha256": "29009BB10F5563EA62F812553E07A80964D8AFCBBB5F840ADD7E736C9F31E13A",
+  "tamanho": 63061341,
   "changelog": [
-    "Licença online: ative o computador uma única vez com o código OK-XXXX-XXXX-XXXX enviado pela equipe OktuCode.",
-    "A licença se renova sozinha pela internet; sem internet o painel funciona por alguns dias.",
-    "Páginas, robôs e Executar todos aparecem conforme o que foi liberado para a sua unidade.",
-    "O código mensal antigo (JD-) continua valendo até o computador ser ativado."
+    "Demonstrativo: corrigido o clique de download do relatório.",
+    "Boleto e Demonstrativo: se o acesso LJ falhar, o CO é executado mesmo assim e a execução é marcada com erro."
   ]
 }
