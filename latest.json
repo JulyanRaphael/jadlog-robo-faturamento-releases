@@ -1,11 +1,12 @@
 {
-  "versao": "1.9.2",
+  "versao": "1.9.3",
   "data": "2026-12-01",
-  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.2/OktuCode-Automacoes-Cliente-Setup-1.9.2.exe",
-  "sha256": "41FDE29813AD81BE676720B57F820813662D15A57C57CDF88B4275238E238EF5",
-  "tamanho": 65127696,
+  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.3/OktuCode-Automacoes-Cliente-Setup-1.9.3.exe",
+  "sha256": "060D11F72DB7A8A7F904DD06D8174A592AACFBB2DAE46AEA0FA7EC01BC0B1CC5",
+  "tamanho": 65122781,
   "changelog": [
-    "Corrigido o erro de certificado ao baixar atualizações e ao conectar na internet: o app agora usa os certificados do Windows.",
-    "Inclui as correções da 1.9.1: download do Demonstrativo e execução do CO quando o acesso LJ falha."
+    "Corrigido o login do CO: cada grupo (LJ e CO) agora entra somente com o próprio acesso, em todos os robôs e validações.",
+    "Grupo sem login ou senha preenchidos mostra um aviso, sem usar o acesso do outro grupo.",
+    "Depois de atualizar, confira e valide o acesso LJ e o acesso CO em Clientes e acessos."
   ]
 }
