@@ -1,12 +1,12 @@
 {
-  "versao": "1.9.4",
+  "versao": "1.9.5",
   "data": "2026-12-02",
-  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.4/OktuCode-Automacoes-Cliente-Setup-1.9.4.exe",
-  "sha256": "8F29025BAAE669F3A7EEFD88A6C5107143AD7AFB6D29A65039E8625CA14B4934",
-  "tamanho": 65124825,
+  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.5/OktuCode-Automacoes-Cliente-Setup-1.9.5.exe",
+  "sha256": "AD94B832B8E4466BBD09C514A0493AF35C836B73321C5B25815D71088E5FA8B8",
+  "tamanho": 65154463,
   "changelog": [
-    "Nova marca Oktu Code: ícone do aplicativo, da janela e do instalador, e logo com o nome no menu lateral.",
-    "Logo nítido em qualquer escala de tela (100%, 150%, 200%).",
-    "Título da janela sem o nome repetido."
+    "Organizar: cada cliente fica em uma pasta só, pelo código (não cria mais duas pastas para o mesmo cliente).",
+    "Novo botão Agrupar no Organizar: junta as pastas do mesmo cliente pelo nome (ex.: TERABYTE 139990 e TERABYTE 212944 viram TERABYTE).",
+    "XML: ao baixar os que faltaram, quem deu timeout baixa o período em partes (3, e depois 5), uma por arquivo."
   ]
 }
