@@ -1,12 +1,12 @@
 {
-  "versao": "1.9.5",
-  "data": "2026-12-02",
-  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.5/OktuCode-Automacoes-Cliente-Setup-1.9.5.exe",
-  "sha256": "AD94B832B8E4466BBD09C514A0493AF35C836B73321C5B25815D71088E5FA8B8",
-  "tamanho": 65154463,
+  "versao": "1.9.6",
+  "data": "2026-12-03",
+  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.6/OktuCode-Automacoes-Cliente-Setup-1.9.6.exe",
+  "sha256": "64DCC336DF4F59CCAA905FBD1285C5595D4EB49C173EC941902730DFFD501084",
+  "tamanho": 65158893,
   "changelog": [
-    "Organizar: cada cliente fica em uma pasta só, pelo código (não cria mais duas pastas para o mesmo cliente).",
-    "Novo botão Agrupar no Organizar: junta as pastas do mesmo cliente pelo nome (ex.: TERABYTE 139990 e TERABYTE 212944 viram TERABYTE).",
-    "XML: ao baixar os que faltaram, quem deu timeout baixa o período em partes (3, e depois 5), uma por arquivo."
+    "Novo robô NFS-e: baixa as notas de serviço dos CTEs sem DACTE encontrados nos demonstrativos (roda só pelo card, fora do Executar todos).",
+    "Botão Verificar NFS-e: mostra quais clientes têm nota de serviço para baixar.",
+    "Turno aberto há mais de 24h no site agora é avisado na hora, sem esperar timeout."
   ]
 }
