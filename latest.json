@@ -1,12 +1,12 @@
 {
-  "versao": "1.9.3",
-  "data": "2026-12-01",
-  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.3/OktuCode-Automacoes-Cliente-Setup-1.9.3.exe",
-  "sha256": "060D11F72DB7A8A7F904DD06D8174A592AACFBB2DAE46AEA0FA7EC01BC0B1CC5",
-  "tamanho": 65122781,
+  "versao": "1.9.4",
+  "data": "2026-12-02",
+  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.4/OktuCode-Automacoes-Cliente-Setup-1.9.4.exe",
+  "sha256": "8F29025BAAE669F3A7EEFD88A6C5107143AD7AFB6D29A65039E8625CA14B4934",
+  "tamanho": 65124825,
   "changelog": [
-    "Corrigido o login do CO: cada grupo (LJ e CO) agora entra somente com o próprio acesso, em todos os robôs e validações.",
-    "Grupo sem login ou senha preenchidos mostra um aviso, sem usar o acesso do outro grupo.",
-    "Depois de atualizar, confira e valide o acesso LJ e o acesso CO em Clientes e acessos."
+    "Nova marca Oktu Code: ícone do aplicativo, da janela e do instalador, e logo com o nome no menu lateral.",
+    "Logo nítido em qualquer escala de tela (100%, 150%, 200%).",
+    "Título da janela sem o nome repetido."
   ]
 }
