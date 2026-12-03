@@ -1,12 +1,11 @@
 {
-  "versao": "1.9.6",
+  "versao": "1.9.7",
   "data": "2026-12-03",
-  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.6/OktuCode-Automacoes-Cliente-Setup-1.9.6.exe",
-  "sha256": "64DCC336DF4F59CCAA905FBD1285C5595D4EB49C173EC941902730DFFD501084",
-  "tamanho": 65158893,
+  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.7/OktuCode-Automacoes-Cliente-Setup-1.9.7.exe",
+  "sha256": "D91B0A13DDB5D18A912C79973A99053F572804754E1CF7C46875A62460ADD663",
+  "tamanho": 65308108,
   "changelog": [
-    "Novo robô NFS-e: baixa as notas de serviço dos CTEs sem DACTE encontrados nos demonstrativos (roda só pelo card, fora do Executar todos).",
-    "Botão Verificar NFS-e: mostra quais clientes têm nota de serviço para baixar.",
-    "Turno aberto há mais de 24h no site agora é avisado na hora, sem esperar timeout."
+    "Novo menu Integrações (API Jadlog): cadastro de clientes com validação na Jadlog, Gerar integração a partir de XML da NF-e ou NOTFIS 5.0 com etiquetas e Excel, e cancelamento de envios em massa.",
+    "O menu Integrações aparece quando a unidade tem o recurso liberado no admin."
   ]
 }
