@@ -1,11 +1,11 @@
 {
-  "versao": "1.9.8",
-  "data": "2026-12-03",
-  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.8/OktuCode-Automacoes-Cliente-Setup-1.9.8.exe",
-  "sha256": "01861DFC03BDA3EF2F6DDE280063AC556B4AC7E708E0CCE198DF43D287271BF1",
-  "tamanho": 65312567,
+  "versao": "1.9.9",
+  "data": "2026-12-04",
+  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.9/OktuCode-Automacoes-Cliente-Setup-1.9.9.exe",
+  "sha256": "01E63633126AF1EC8144BC0F8C98B1D4A7E86F34BD219BA3D1D8C9EAE566880D",
+  "tamanho": 65314694,
   "changelog": [
-    "Novo botão Editar planilhas no Organizar: os demonstrativos baixados viram tabela do Excel, sem a linha de título, com filtro e cabeçalho vermelho.",
-    "O robô NFS-e continua lendo os demonstrativos depois de editados."
+    "Agrupar (Organizar): junta as pastas pela primeira palavra do nome. Ex.: MEDJET LTDA e MEDJET LTDA - CONTA DEVOLUÇÃO viram a pasta MEDJET, com todos os arquivos dentro, e as pastas antigas são apagadas.",
+    "Pastas criadas pelo Agrupar antigo também são juntadas, e o Organizar passa a colocar os arquivos novos na pasta agrupada."
   ]
 }
