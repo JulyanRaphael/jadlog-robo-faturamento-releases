@@ -1,11 +1,11 @@
 {
-  "versao": "1.9.9",
+  "versao": "1.9.10",
   "data": "2026-12-04",
-  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.9/OktuCode-Automacoes-Cliente-Setup-1.9.9.exe",
-  "sha256": "01E63633126AF1EC8144BC0F8C98B1D4A7E86F34BD219BA3D1D8C9EAE566880D",
-  "tamanho": 65314694,
+  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.10/OktuCode-Automacoes-Cliente-Setup-1.9.10.exe",
+  "sha256": "5318E40D3AD9DE7CEA8B93C768D8D925A41F1C2EEB042156FC8A19A20014B846",
+  "tamanho": 65322451,
   "changelog": [
-    "Agrupar (Organizar): junta as pastas pela primeira palavra do nome. Ex.: MEDJET LTDA e MEDJET LTDA - CONTA DEVOLUÇÃO viram a pasta MEDJET, com todos os arquivos dentro, e as pastas antigas são apagadas.",
-    "Pastas criadas pelo Agrupar antigo também são juntadas, e o Organizar passa a colocar os arquivos novos na pasta agrupada."
+    "Agrupar: quando o nome começa com uma palavra genérica, a pasta mantém o nome real do cliente (ex.: LOJAS MILIUM em vez de LOJAS, COSMETICOS DA SUPER em vez de COSMETICOS).",
+    "Agrupar: apaga todas as pastas vazias que sobram na pasta do faturamento."
   ]
 }
