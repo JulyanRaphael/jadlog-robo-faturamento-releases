@@ -1,11 +1,11 @@
 {
-  "versao": "1.9.10",
+  "versao": "1.9.11",
   "data": "2026-12-04",
-  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.10/OktuCode-Automacoes-Cliente-Setup-1.9.10.exe",
-  "sha256": "5318E40D3AD9DE7CEA8B93C768D8D925A41F1C2EEB042156FC8A19A20014B846",
-  "tamanho": 65322451,
+  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.11/OktuCode-Automacoes-Cliente-Setup-1.9.11.exe",
+  "sha256": "88565CBDE3BAF02D5F1BE9568F4FD8C3C7370EE741888D41D081BF7CC7A89CC7",
+  "tamanho": 65323086,
   "changelog": [
-    "Agrupar: quando o nome começa com uma palavra genérica, a pasta mantém o nome real do cliente (ex.: LOJAS MILIUM em vez de LOJAS, COSMETICOS DA SUPER em vez de COSMETICOS).",
-    "Agrupar: apaga todas as pastas vazias que sobram na pasta do faturamento."
+    "Organizar e Agrupar apagam as pastas vazias que sobram na pasta do faturamento, inclusive as que parecem vazias mas guardam arquivos ocultos (trava do Excel ~$, .tmp, desktop.ini) ou estão como somente leitura.",
+    "Se uma pasta não puder ser apagada (aberta no Excel/Explorer), o log avisa qual é."
   ]
 }
