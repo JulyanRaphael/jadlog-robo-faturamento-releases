@@ -1,11 +1,11 @@
 {
-  "versao": "1.9.11",
-  "data": "2026-12-04",
-  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.11/OktuCode-Automacoes-Cliente-Setup-1.9.11.exe",
-  "sha256": "88565CBDE3BAF02D5F1BE9568F4FD8C3C7370EE741888D41D081BF7CC7A89CC7",
-  "tamanho": 65323086,
+  "versao": "1.9.12",
+  "data": "2026-12-07",
+  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.12/OktuCode-Automacoes-Cliente-Setup-1.9.12.exe",
+  "sha256": "1B415BE4EE2CF17144FAC02D189EFE10E981060A7A63E629447A22363F7649E0",
+  "tamanho": 65326176,
   "changelog": [
-    "Organizar e Agrupar apagam as pastas vazias que sobram na pasta do faturamento, inclusive as que parecem vazias mas guardam arquivos ocultos (trava do Excel ~$, .tmp, desktop.ini) ou estão como somente leitura.",
-    "Se uma pasta não puder ser apagada (aberta no Excel/Explorer), o log avisa qual é."
+    "Atualização mais segura: antes de instalar, encerra robôs e o driver do Playwright que ainda estejam abertos, e tenta de novo se a instalação falhar.",
+    "Se faltar algum arquivo da instalação, o app mostra um aviso pedindo para reinstalar, em vez de fechar com erro."
   ]
 }
