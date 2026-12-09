@@ -1,11 +1,12 @@
 {
-  "versao": "1.9.12",
-  "data": "2026-12-07",
-  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.12/OktuCode-Automacoes-Cliente-Setup-1.9.12.exe",
-  "sha256": "1B415BE4EE2CF17144FAC02D189EFE10E981060A7A63E629447A22363F7649E0",
-  "tamanho": 65326176,
+  "versao": "1.9.13",
+  "data": "2026-12-09",
+  "url": "https://github.com/JulyanRaphael/jadlog-robo-faturamento-releases/releases/download/v1.9.13/OktuCode-Automacoes-Cliente-Setup-1.9.13.exe",
+  "sha256": "6B6D131763FCBE75C20A2E68396F2ECA8A4C3D37A9C7CFBD79B48022FA0869B2",
+  "tamanho": 65341911,
   "changelog": [
-    "Atualização mais segura: antes de instalar, encerra robôs e o driver do Playwright que ainda estejam abertos, e tenta de novo se a instalação falhar.",
-    "Se faltar algum arquivo da instalação, o app mostra um aviso pedindo para reinstalar, em vez de fechar com erro."
+    "Login mais robusto: se o portal pedir código MFA ou a tela de login falhar, o robô tenta de novo em vez de pular o grupo (ex.: o CO depois da LJ).",
+    "O acesso validado fica salvo (verde) ao reabrir o app; fica vermelho, com aviso, se um robô não conseguir entrar.",
+    "Cliente com acento no nome (ex.: QUATTRO IMPORTAÇÃO) agora é encontrado no portal: a busca tenta também sem acento."
   ]
 }
